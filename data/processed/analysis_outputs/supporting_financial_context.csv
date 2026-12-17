@@ -1,0 +1,6 @@
+year,depreciation_total_ngn_billion,depreciation_in_cost_of_sales_ngn_billion,depreciation_in_cost_of_sales_share_of_total_pct,operating_profit_ngn_billion,profit_before_tax_ngn_billion,profit_after_tax_ngn_billion,items_between_operating_profit_and_pbt_ngn_billion,items_between_pbt_and_pat_ngn_billion
+2021,8.409395,,,71.965945,61.875342,40.037277,10.090603,21.838065
+2022,9.752565,,,87.468624,71.109371,48.965488,16.359253,22.143883
+2023,11.672988,10.527034,90.182856,123.787596,-104.025429,-79.473781,227.813025,-24.551648
+2024,28.940817,27.162528,93.855429,167.876262,-221.588549,-164.595022,389.464811,-56.993527
+2025,39.111186,36.718562,93.882507,225.382678,166.846778,104.966001,58.5359,61.880777

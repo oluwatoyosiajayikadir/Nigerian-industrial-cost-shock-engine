@@ -1,0 +1,28 @@
+check,status,detail
+Required columns,PASS,All 14 required columns are present.
+Numeric data types,PASS,All 12 numeric columns contain only numbers or blanks.
+Company scope,INFO,Single company in dataset: Nestle Nigeria.
+Duplicate company-year records,PASS,Each company-year appears exactly once.
+Consecutive years,PASS,Years 2021-2025 are consecutive.
+Missing values: core financial columns,PASS,"No blanks in revenue, profit lines or total depreciation."
+Missing values: detailed cost components,INFO,"Complete for [2023, 2024, 2025]. Outside those years: 12 blank cell(s) left blank (not estimated, not zero-filled) and 0 populated cell(s) (ignored by the cost-structure and scenario analysis)."
+Depreciation consistency,PASS,Depreciation inside cost of sales never exceeds total depreciation.
+Value sanity,PASS,Revenue positive; cost of sales and cost components non-negative.
+Cost reconciliation 2023,PASS,Six components sum to cost of sales; difference 0.000000000 NGN bn (tolerance 1e-05).
+Cost reconciliation 2024,PASS,Six components sum to cost of sales; difference -0.000000000 NGN bn (tolerance 1e-05).
+Cost reconciliation 2025,PASS,Six components sum to cost of sales; difference 0.000000000 NGN bn (tolerance 1e-05).
+Identity: COS + gross profit = revenue,PASS,Largest gap 1.14e-13 NGN bn.
+Identity: gross margin + COS ratio = 100%,PASS,Largest gap 0.00e+00 percentage points.
+Cost shares sum to 100% of cost of sales,PASS,Largest gap 1.42e-14 percentage points.
+Category contributions sum to 100% within each period,PASS,Largest gap 0.000000 percentage points.
+Growth comparisons match historical table,PASS,Largest gap 0.00e+00 percentage points.
+Baseline scenario reproduces reported gross margin,PASS,Largest gap 0.00e+00 percentage points.
+Scenarios: revised COS + revised gross profit = revenue,PASS,Largest gap 1.14e-13 NGN bn.
+Combined shocks equal the sum of individual shocks,PASS,Largest gap 2.84e-14 NGN bn.
+Recovery: recovered + unrecovered = additional cost,PASS,Largest gap 0.00e+00 NGN bn.
+Recovery: 100% recovery restores baseline gross profit,PASS,Largest gap 0.00e+00 NGN bn.
+2025 raw-material cost matches the figure in the project brief,PASS,Dataset 436.209426 NGN bn versus brief 436.21 NGN bn.
+"Parity with Streamlit simulator formulas (10% shock, 50% recovery)",PASS,Engine revenue-channel margin 33.676521% versus simulator formula 33.676521%.
+Energy costs,INFO,The cleaned dataset has no energy-cost field. Nothing here treats direct overheads or any other line as energy cost.
+FX disclosures,INFO,"No FX sensitivity or FX loss data is used. Nothing here is an FX loss, imported-input expenditure or production-cost estimate."
+Result types,INFO,Historical files hold observed and derived figures. Scenario files hold hypothetical results and carry result_type = 'Hypothetical scenario'.

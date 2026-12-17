@@ -1,0 +1,4 @@
+year,cost_of_sales_ngn_billion,total_detailed_costs_ngn_billion,reconciliation_difference_ngn_billion,difference_pct_of_cost_of_sales,reconciled,status
+2023,329.945347,329.945347,0.0,0.0,True,Reconciled within tolerance
+2024,652.459896,652.459896,0.0,0.0,True,Reconciled within tolerance
+2025,771.881648,771.881648,0.0,0.0,True,Reconciled within tolerance
